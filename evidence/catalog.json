@@ -1,0 +1,20 @@
+{
+  "documents": [
+    {
+      "id": "profile-boundaries",
+      "title": "Profile boundaries",
+      "keywords": ["profile", "boundary", "runtime", "workspace"],
+      "path": "evidence/sources/profile-boundaries.md",
+      "sha256": "291a3f0fe7601817e3ea62ce64a16eaf4cddcda7d3102bcc95dbd25e5358e38e",
+      "related": ["verification-gates"]
+    },
+    {
+      "id": "verification-gates",
+      "title": "Verification gates",
+      "keywords": ["candidate", "source", "digest", "verify", "fail closed"],
+      "path": "evidence/sources/verification-gates.md",
+      "sha256": "4d8dc1a5ccb52c13c717b80db66d58a3ba0f830b57b0a9297ebc1571e1d449ce",
+      "related": ["profile-boundaries"]
+    }
+  ]
+}
